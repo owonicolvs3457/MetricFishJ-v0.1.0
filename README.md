@@ -15,4 +15,4 @@ ImageJ plugin for morphometric measurements on fish images.
 ImageJ 1.54 or later (BeanShell and Jython available).
 
 ## Authors
-OWO Nicolas Roland, N'GUESSAN Kouame Emmanuel
+OWO Nicolas Roland
